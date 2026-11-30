@@ -1,0 +1,88 @@
+# REFLEKSI TIM PINKIE LAUNDRY
+
+## 1. Identitas Proyek
+
+| Keterangan | Isi |
+|---|---|
+| Nama Proyek | Website Pinkie Laundry |
+| Kelompok | 3 |
+| Program Studi | Sistem Informasi |
+| Mata Kuliah | Evaluasi Kualitas dan Kesiapan Go-Live Aplikasi |
+| Anggota | Adelya Miranti, Amanda Rahmadani, Nafisa Seftia Bella |
+
+## 2. Refleksi Menggunakan Siklus Gibbs
+
+### 2.1 Description (Deskripsi Pengalaman)
+
+Selama mengerjakan proyek Website Pinkie Laundry, kelompok melakukan beberapa tahapan, mulai dari memahami kebutuhan sistem, menyusun test case, melakukan pengujian fitur, mencatat kesalahan, memperbaiki bug, hingga menyusun laporan dan dokumentasi portofolio.
+
+Website Pinkie Laundry memiliki fitur pelanggan dan admin. Fitur pelanggan meliputi registrasi, login, pembuatan pesanan, melihat daftar harga, pembayaran, dan unggah bukti pembayaran. Sementara itu, fitur admin meliputi pengelolaan data pelanggan, layanan, harga, rekening, serta verifikasi pembayaran.
+
+Dalam proses pengujian, kelompok menemukan kesalahan pada validasi berat pesanan. Sistem awalnya masih menerima berat cucian sebesar 0 kg, padahal berat minimal yang ditentukan adalah 0,1 kg.
+
+Kelompok kemudian melakukan perbaikan dengan menambahkan validasi berat minimal dan melakukan pengujian ulang untuk memastikan kesalahan tersebut sudah diperbaiki.
+
+### 2.2 Feelings (Perasaan)
+
+Selama proses pengerjaan proyek, kelompok memperoleh pengalaman baru dalam melakukan pengujian aplikasi secara lebih terstruktur.
+
+Pada awal pengerjaan, terdapat beberapa kesulitan dalam menentukan skenario pengujian, menyusun dokumentasi, dan membedakan setiap jenis pengujian.
+
+Ketika menemukan bug pada fitur tambah pesanan, kelompok menyadari bahwa sebuah fitur yang terlihat berjalan dengan baik belum tentu sepenuhnya sesuai dengan kebutuhan sistem.
+
+Setelah bug berhasil diperbaiki, kelompok memperoleh pemahaman yang lebih baik mengenai pentingnya validasi dan pengujian ulang.
+
+### 2.3 Evaluation (Evaluasi)
+
+Beberapa hal yang berjalan dengan baik selama pengerjaan proyek adalah:
+
+1. Website telah memiliki fitur utama untuk pelanggan dan admin.
+2. Kelompok berhasil menyusun 10 skenario Black Box Testing.
+3. Pengujian membantu menemukan kesalahan pada validasi berat pesanan.
+4. Bug yang ditemukan berhasil diperbaiki.
+5. Dokumentasi pengujian dan hasil perbaikan mulai disusun secara terstruktur.
+
+Adapun hal-hal yang masih perlu diperbaiki adalah:
+
+1. Pengujian integrasi perlu dilengkapi dengan hasil dan bukti pelaksanaan.
+2. Pengujian sistem secara keseluruhan masih perlu dilakukan.
+3. Acceptance Testing perlu dilengkapi dengan hasil penerimaan pengguna.
+4. Pengujian kinerja dan keamanan masih memerlukan pemeriksaan lebih lanjut.
+5. Dokumentasi bukti pengujian perlu dibuat lebih lengkap dan konsisten.
+
+### 2.4 Analysis (Analisis)
+
+Berdasarkan pengalaman selama pengerjaan proyek, kelompok memahami bahwa pengujian merupakan bagian penting dalam pengembangan sistem.
+
+Kesalahan validasi berat pesanan menunjukkan bahwa sistem perlu diperiksa menggunakan berbagai kondisi input, bukan hanya input normal.
+
+Selain itu, penyusunan dokumentasi juga membutuhkan ketelitian agar hasil pengujian dapat ditelusuri kembali. Setiap test case perlu memiliki hasil yang jelas dan didukung bukti yang sesuai.
+
+Kelompok juga memahami bahwa pengujian Black Box, Integration Testing, System Testing, dan Acceptance Testing memiliki tujuan yang berbeda sehingga pelaksanaannya perlu disesuaikan dengan kebutuhan pengujian.
+
+### 2.5 Conclusion (Kesimpulan)
+
+Dari keseluruhan proses pengerjaan proyek, kelompok memperoleh pemahaman bahwa keberhasilan sebuah website tidak hanya dilihat dari tampilan dan fitur yang tersedia, tetapi juga dari ketepatan fungsi, validasi data, keamanan, dan kemudahan penggunaannya.
+
+Kegiatan pengujian membantu kelompok menemukan kesalahan yang sebelumnya tidak terlihat ketika website hanya digunakan secara biasa.
+
+Kelompok juga menyadari bahwa setiap perbaikan perlu disertai pengujian ulang agar perubahan yang dilakukan tidak menimbulkan kesalahan baru.
+
+### 2.6 Action Plan (Rencana Tindakan)
+
+Untuk meningkatkan kualitas proyek dan proses pengerjaan berikutnya, kelompok merencanakan beberapa tindakan:
+
+1. Menyusun test case sebelum melakukan pengujian.
+2. Melakukan pengujian pada kondisi input normal maupun tidak normal.
+3. Melengkapi Integration Testing, System Testing, dan Acceptance Testing.
+4. Mendokumentasikan setiap hasil pengujian menggunakan screenshot.
+5. Mencatat setiap bug yang ditemukan beserta tindakan perbaikannya.
+6. Melakukan regression testing setelah perbaikan sistem.
+7. Melakukan backup database sebelum perubahan besar.
+8. Meningkatkan koordinasi dan pembagian tugas antaranggota kelompok.
+
+## 3. Kesimpulan Refleksi Tim
+
+Melalui proyek Website Pinkie Laundry, kelompok memperoleh pengalaman dalam melakukan pengujian perangkat lunak, menemukan dan memperbaiki bug, serta menyusun dokumentasi kualitas sistem.
+
+Pengalaman ini menjadi pembelajaran penting bahwa pengujian dan evaluasi harus dilakukan secara terencana agar sistem yang dikembangkan dapat memenuhi kebutuhan pengguna dengan lebih baik.
