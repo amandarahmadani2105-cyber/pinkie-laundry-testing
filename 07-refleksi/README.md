@@ -1,6 +1,3 @@
-# 07 – REFLEKSI TIM PINKIE LAUNDRY
-
-## 1. Deskripsi
 
 Folder ini berisi dokumentasi refleksi dan evaluasi kerja sama kelompok selama proses pengerjaan proyek Testing dan Implementasi Website Pinkie Laundry.
 
