@@ -71,18 +71,8 @@ Setelah kode diperbaiki, dilakukan pengujian ulang untuk memastikan validasi ber
 
 Defect BUG-001 dinyatakan FIXED karena hasil pengujian ulang menunjukkan bahwa sistem sudah menolak berat 0 kg dan menerima berat minimal 0,1 kg.
 
-## 4. Dokumentasi Bukti Pengujian
 
-Bukti pengujian disimpan pada folder `03-evidence` di repository GitHub.
-
-| ID Bukti | Dokumentasi |
-|---|---|
-| EV-001 | Tampilan kode sebelum perbaikan |
-| EV-002 | Tampilan website saat input 0 kg sebelum perbaikan |
-| EV-003 | Tampilan kode setelah perbaikan |
-| EV-004 | Tampilan website saat pengujian ulang setelah perbaikan |
-
-## 5. Kesimpulan
+## 4. Kesimpulan
 
 Berdasarkan hasil pengujian, ditemukan satu defect pada fitur Tambah Pesanan, yaitu sistem menerima berat cucian 0 kg. Kesalahan tersebut disebabkan oleh kondisi validasi yang belum sesuai dengan ketentuan berat minimal.
 
